@@ -1,3 +1,4 @@
 # gaurav-demo
-this is my first git repository 
-author -gaurav bharti 
+this is my first git repository
+<br>
+author -gaurav bharti  
